@@ -5,7 +5,7 @@ Semantic search over your own PDF notes. Upload a PDF, ask in plain language, ge
 Semantic search over your own notes. Upload a PDF, ask a question in plain
 language, and get the most relevant passages with page numbers.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:** https://studymate-anirban.streamlit.app
 
 ## How it works
 1. PDF text is extracted page by page (`pypdf`).
